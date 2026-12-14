@@ -78,7 +78,7 @@ export const projectsData = [
     technologies: ['Next.js', 'React', 'Tailwind CSS', 'Node.js', 'GPT-API', 'WebSockets'],
     date: '2026',
     client: 'Helyonex Proprietary',
-    github: 'https://github.com',
+    github: '#',
     demo: 'https://lovenest.helyonex.com/'
   },
   {
@@ -121,7 +121,7 @@ export const projectsData = [
     technologies: ['Next.js', 'React', 'Tailwind CSS', 'Vision AI', 'Node.js', 'Vercel'],
     date: '2026',
     client: 'Helyonex AI Solutions',
-    github: 'https://github.com',
+    github: '#',
     demo: 'https://captionbrainai.helyonex.com/'
   },
   {
@@ -143,7 +143,7 @@ export const projectsData = [
     technologies: ['Python', 'Django', 'PostgreSQL', 'Bootstrap', 'JavaScript', 'AJAX'],
     date: '2025',
     client: 'Educational Institutions',
-    github: 'https://github.com',
+    github: 'https://github.com/AmanKtyr/Gurukulsetu',
     demo: '#'
   },
   {
@@ -254,7 +254,7 @@ export const projectsData = [
     technologies: ['Next.js', 'React', 'Tailwind CSS', 'Node.js', 'PostgreSQL', 'Google Auth'],
     date: '2025',
     client: 'Mafroosh Luxury Decor',
-    github: 'https://github.com',
+    github: '#',
     demo: 'https://mafroosh.in/'
   }
 ];
