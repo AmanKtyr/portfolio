@@ -31,8 +31,8 @@ const About = () => {
       <div className="container">
         <SectionHeading
           number="01"
-          title="MISSION"
-          accent="STRATEGY"
+          title="ABOUT"
+          accent="ME"
           subtitle={t('about.aboutMeText')}
         />
 
@@ -41,7 +41,7 @@ const About = () => {
             <VisualSection>
               <AboutImageContainer>
                 <AboutImage>
-                  <img src={aboutImg} alt="Aman Katiyar" width="500" height="500" loading="lazy" />
+                  <img src={aboutImg} alt="Aman Katiyar - Full-Stack Software Engineer and AI Developer" width="500" height="500" loading="lazy" />
                   <div className="scan-line"></div>
                 </AboutImage>
               </AboutImageContainer>
@@ -49,12 +49,12 @@ const About = () => {
 
             <TextSection>
               <HeaderArea>
-                <span className="pre-title">Profile Identity</span>
+                <span className="pre-title">Profile Overview</span>
                 <h3>{t('about.aboutMeHeader')}</h3>
               </HeaderArea>
 
               <BioText>
-                I am a Full-Stack Systems Architect dedicated to engineering high-performance digital ecosystems. My approach bridges the gap between advanced business requirements and robust technical execution.
+                I specialize in building production web applications, scalable REST APIs, and AI-powered automation using Python, Django, React, and Next.js—taking projects cleanly from architecture to deployment.
               </BioText>
 
               <InfoGrid>
@@ -63,16 +63,16 @@ const About = () => {
                   <span className="value">Aman Katiyar</span>
                 </InfoItem>
                 <InfoItem>
-                  <span className="label">Endpoint_Email</span>
+                  <span className="label">Email</span>
                   <span className="value">amankatiyar.tech01@gmail.com</span>
                 </InfoItem>
                 <InfoItem>
-                  <span className="label">Location_Node</span>
+                  <span className="label">Location</span>
                   <span className="value">Lucknow, UP, India</span>
                 </InfoItem>
                 <InfoItem>
-                  <span className="label">Professional_Title</span>
-                  <span className="value">Full-Stack Architect</span>
+                  <span className="label">Role</span>
+                  <span className="value">Full-Stack & AI Engineer</span>
                 </InfoItem>
               </InfoGrid>
             </TextSection>
@@ -82,22 +82,22 @@ const About = () => {
             <SkillBox>
               <div className="icon-row"><FaCode /></div>
               <h4>{t('about.skillItems.webDev')}</h4>
-              <span>Scalable Architectures</span>
+              <span>React, Next.js &amp; TypeScript</span>
             </SkillBox>
             <SkillBox>
               <div className="icon-row"><FaLaptopCode /></div>
               <h4>{t('about.skillItems.crmDev')}</h4>
-              <span>Enterprise Logic</span>
+              <span>Python, Django &amp; PostgreSQL</span>
             </SkillBox>
             <SkillBox>
               <div className="icon-row"><FaBrain /></div>
               <h4>{t('about.skillItems.genAI')}</h4>
-              <span>Agentic Systems</span>
+              <span>OpenAI, Claude &amp; MCP</span>
             </SkillBox>
             <SkillBox>
               <div className="icon-row"><FaShieldAlt /></div>
               <h4>{t('about.skillItems.security')}</h4>
-              <span>Resilient Ecosystems</span>
+              <span>JWT, OAuth 2.0 &amp; Docker</span>
             </SkillBox>
           </SkillsSection>
 

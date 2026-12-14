@@ -1,478 +1,479 @@
 {
   "logo": {
-    "tagline": "Full-Stack Architect"
+    "tagline": "Full-Stack & AI Engineer"
   },
   "header": {
     "home": "Home",
-    "about": "Expertise",
-    "skills": "Tech Stack",
+    "about": "About",
+    "skills": "Skills",
     "projects": "Projects",
-    "services": "Solutions",
+    "services": "Services",
     "blog": "Insights",
     "contact": "Contact",
-    "hireMe": "Get in Touch"
+    "hireMe": "Hire Me"
   },
   "hero": {
-    "greeting": "Crafting the Future of",
-    "profession": "Intelligent Systems",
-    "description": "I engineer high-performance, scalable digital ecosystems that merge advanced AI with robust architecture. Delivering production-grade solutions for global businesses and elite recruiters seeking technical excellence.",
-    "hireMe": "Get in Touch",
-    "viewProjects": "Review My Work",
-    "scrollDown": "Explore More"
+    "greeting": "Full-Stack Software Engineer & AI Developer",
+    "profession": "Building Scalable Web Apps & AI Systems",
+    "description": "I design and ship production-ready web applications, SaaS platforms, and autonomous AI workflows using Python, Django, React, and Next.js. Available for senior engineering roles and select freelance projects.",
+    "hireMe": "Hire Me",
+    "viewProjects": "View Projects",
+    "scrollDown": "Scroll Down"
   },
   "about": {
-    "title": "Strategic Expertise",
-    "subtitle": "Bridging Innovation with Reliability",
+    "title": "About Me",
+    "subtitle": "3+ years building production web apps, SaaS platforms, and AI systems",
     "name": "Name:",
     "email": "Email:",
-    "location": "Global Presence:",
-    "freelance": "Strategic Partner Availability:",
-    "available": "Open for New Challenges",
-    "downloadCV": "Download CV",
-    "aboutMeHeader": "Full-Stack Systems Architect & AI Solutions Engineer",
-    "aboutMeText": "I engineer high-performance, scalable digital ecosystems where architectural integrity meets AI-driven innovation. With a focus on enterprise-grade reliability, I bridge the gap between complex business logic and robust technical execution. From architecting distributed backends to leading intelligent agentic workflows, I deliver production-grade solutions that scale with global ambition.",
+    "location": "Location:",
+    "freelance": "Availability:",
+    "available": "Open to Full-Time Roles & Freelance Projects",
+    "downloadCV": "Download Resume",
+    "aboutMeHeader": "Full-Stack Software Engineer & AI Solutions Developer",
+    "aboutMeText": "I am a Full-Stack Software Engineer and AI Developer based in Lucknow, India, with over 3 years of experience building scalable web applications, multi-tenant SaaS products, and LLM-powered automation. I work across Python, Django, FastAPI, React, Next.js, and PostgreSQL—taking products from system architecture to production deployment.",
     "stats": {
-      "experience": "Years of Strategic Experience",
-      "projects": "Production Ecosystems Built",
-      "clients": "Enterprise Collaborations",
-      "awards": "Technical Excellence Awards"
+      "experience": "Years of Experience",
+      "projects": "Production Apps Delivered",
+      "clients": "Clients & Collaborations",
+      "awards": "Technical Certifications"
     },
     "skillItems": {
-      "webDev": "Web Architecture",
-      "crmDev": "Enterprise Logic",
-      "genAI": "Agentic Systems",
-      "security": "Security Architecture"
+      "webDev": "Full-Stack Web Apps",
+      "crmDev": "SaaS & ERP Systems",
+      "genAI": "AI Agents & LLM APIs",
+      "security": "API & Cloud Security"
     },
     "journey": {
-      "title": "Professional Evolution",
-      "subtitle": "Education & Industry Experience",
+      "title": "Experience & Education",
+      "subtitle": "Career timeline, engineering roles, and academic background",
       "currentRole": {
         "date": "Oct 2025 - Present",
         "title": "Full-Stack Software Engineer",
         "company": "Bhatt Square Pvt. Ltd.",
-        "desc": "Leading backend architecture with Python/Django and building high-performance frontend systems using Nest.js. Developing strategic Gym Management Software and complex E-commerce ecosystems."
+        "desc": "Leading backend architecture with Python and Django while building high-performance frontends in Next.js and TypeScript. Delivering production SaaS platforms, gym management software, and custom e-commerce applications."
       },
       "previousRole": {
         "date": "2024 - Oct 2025",
         "title": "Full-Stack Web Developer",
         "company": "Sipher Web Pvt. Ltd.",
-        "desc": "Engineered scalable web applications and high-end RESTful APIs with Python/Django and React.js."
+        "desc": "Engineered scalable web applications, ERP/CRM dashboards, and RESTful APIs using Python, Django, PostgreSQL, and React.js."
       },
       "apprenticeship": {
         "date": "2022 (6 Months)",
-        "title": "Technical Apprenticeship",
+        "title": "Software Development Apprentice",
         "company": "Softpro India",
-        "desc": "Architected production-ready portals and responsive UI/UX systems using PHP and modern CSS."
+        "desc": "Built responsive web portals and database-driven UI modules using PHP, MySQL, JavaScript, and modern CSS."
       },
       "training": {
         "date": "2021 (Summer)",
-        "title": "Advanced Strategic Training",
+        "title": "Python & Django Industrial Training",
         "company": "Softpro India",
-        "desc": "Developed secure financial architectures and enterprise-level Django applications."
+        "desc": "Developed secure role-based web applications and relational database schemas using Python and Django."
       },
       "degree": {
         "date": "2022 - 2025",
-        "title": "B.Tech in CSE",
-        "company": "Abdul Kalam Technical University Lucknow",
-        "desc": "Academic excellence in Software Architecture and Computer Science Engineering."
+        "title": "B.Tech in Computer Science & Engineering",
+        "company": "Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow",
+        "desc": "Focused on Software Engineering, Data Structures, Database Management Systems, and Distributed Computing."
       },
       "diploma": {
         "date": "2019 - 2022",
-        "title": "Diploma in CS",
-        "company": "Jawaharlal Nehru Polytechnic, MMB, Sitapur, UP",
-        "desc": "Foundation in Computing, Data Structures, and Algorithmic Logic."
+        "title": "Diploma in Computer Science",
+        "company": "Jawaharlal Nehru Polytechnic, Sitapur, UP",
+        "desc": "Built a strong foundation in C/C++, Java, algorithms, networking, and relational databases."
       },
       "school": {
         "date": "2019",
-        "title": "Secondary Education",
-        "company": "M.D. Inter College Kannauj",
-        "desc": "Completed Higher Secondary with a focus on logic and science."
+        "title": "Higher Secondary Education",
+        "company": "M.D. Inter College, Kannauj",
+        "desc": "Completed senior secondary studies with a focus on Mathematics, Physics, and Computer Science."
       }
     }
   },
   "skills": {
-    "title": "Technical Arsenal",
-    "subtitle": "Cutting-edge technologies I master to deliver success",
-    "frontend": "Modern UI Engineering",
-    "backend": "Scalable Infrastructure",
-    "design": "Human-Centric UX/UI",
-    "other": "Production Ecosystem",
-    "skillsDescription": "My tech stack is handpicked for speed, reliability, and security. I don't just use tools; I architect solutions that provide a superior competitive advantage.",
+    "title": "Technical Skills",
+    "subtitle": "Production-tested languages, frameworks, databases, and AI tooling",
+    "frontend": "Frontend Engineering",
+    "backend": "Backend & APIs",
+    "design": "UI/UX & Accessibility",
+    "other": "DevOps & AI Tooling",
+    "skillsDescription": "A practical, production-proven technology stack chosen for speed, maintainability, and scale across frontend interfaces, backend APIs, databases, and AI workflows.",
     "techStackTitle": "Tech Stack",
-    "techStackSubtitle": "Technologies I work with",
-    "learningPathTitle": "My Learning Path",
-    "learningPathSubtitle": "How I developed my skills over time",
+    "techStackSubtitle": "Core technologies I use in production",
+    "learningPathTitle": "Engineering Progression",
+    "learningPathSubtitle": "How my full-stack and AI engineering skillset evolved",
     "skillCards": [
       {
         "category": "core",
-        "title": "Core Specialization",
-        "desc": "Foundational programming languages and frameworks that form the backbone of my technical expertise.",
-        "list": ["Python", "Django", "Next.js / React.js", "JavaScript (ES6+)", "HTML5 / CSS3"]
+        "title": "Core Languages & Frameworks",
+        "desc": "Primary languages and full-stack frameworks I use daily to ship fast, maintainable software.",
+        "list": ["Python", "Django & Django REST Framework", "React.js & Next.js", "TypeScript & JavaScript (ES6+)", "HTML5 / CSS3"]
       },
       {
         "category": "frameworks",
-        "title": "Frameworks & Libraries",
-        "desc": "Modern tools and libraries I use to build high-performance, interactive, and visually stunning user interfaces.",
-        "list": ["Tailwind CSS", "Framer Motion", "Bootstrap", "Three.js"]
+        "title": "Frontend & UI Libraries",
+        "desc": "Modern styling and motion libraries for responsive, accessible, and high-converting interfaces.",
+        "list": ["Tailwind CSS", "Styled Components", "Framer Motion & GSAP", "Three.js"]
       },
       {
         "category": "backend",
-        "title": "Backend Engineering",
-        "desc": "Architecting secure and scalable server-side systems, specializing in AI integration and complex data flow.",
-        "list": ["REST API Development", "Authentication Systems", "Database Design", "Generative AI Integration"]
+        "title": "Backend & API Engineering",
+        "desc": "Designing clean, well-documented server-side architectures, microservices, and third-party integrations.",
+        "list": ["RESTful API Design", "FastAPI & Node.js / Express", "WebSockets & Real-Time Sync", "WhatsApp & Payment Gateways"]
       },
       {
         "category": "database",
-        "title": "Data Management",
-        "desc": "Expertise in both relational and non-relational database systems for reliable and efficient data storage.",
-        "list": ["PostgreSQL", "MySQL", "SQLite", "Supabase / Firebase"]
+        "title": "Databases & Storage",
+        "desc": "Schema design, query optimization, and indexing across relational and cloud databases.",
+        "list": ["PostgreSQL", "MySQL", "SQLite", "Supabase & Firebase"]
       },
       {
         "category": "security",
         "title": "Authentication & Security",
-        "desc": "Implementing robust security protocols and modern authentication solutions for user data protection.",
-        "list": ["JWT (JSON Web Tokens)", "OAuth 2.0", "Clerk Authentication"]
+        "desc": "Implementing industry-standard authentication, role-based access control, and OWASP best practices.",
+        "list": ["JWT (JSON Web Tokens)", "OAuth 2.0 & Google Auth", "Clerk Authentication", "Role-Based Access Control (RBAC)"]
       },
       {
         "category": "tools",
-        "title": "Engineering Tools",
-        "desc": "Professional tools and environments used for version control, containerization, and API testing.",
-        "list": ["Git & GitHub", "Docker (Basic)", "Postman", "Linux (Ubuntu/Debian)"]
+        "title": "Developer & DevOps Tools",
+        "desc": "Daily workflow tools for version control, containerization, API testing, and Linux administration.",
+        "list": ["Git & GitHub", "Docker", "Postman & Swagger", "Linux (Ubuntu / Debian)"]
       },
       {
         "category": "deployment",
-        "title": "Cloud & Deployment",
-        "desc": "Provisioning and managing cloud infrastructure, CI/CD pipelines, and secure web server configurations.",
-        "list": ["VPS (Virtual Private Server)", "GitHub Actions CI/CD", "Nginx / Gunicorn / PM2", "SSL & Domain Configuration"]
+        "title": "Cloud, Hosting & CI/CD",
+        "desc": "Deploying and maintaining reliable production servers with automated pipelines and SSL security.",
+        "list": ["VPS & AWS Cloud Hosting", "GitHub Actions CI/CD", "Nginx, Gunicorn & PM2", "SSL, DNS & Domain Setup"]
       },
       {
         "category": "ai",
-        "title": "AI & Intelligent Systems",
-        "desc": "Integrating cutting-edge Generative AI and Agentic patterns to build self-evolving and intelligent digital products.",
-        "list": ["Generative AI Integration", "OpenAI & LLM APIs", "Agentic Workflows", "Prompt Engineering"]
+        "title": "AI Agents & LLM Integration",
+        "desc": "Building practical AI features, multi-agent coding tools, and automated business workflows.",
+        "list": ["OpenAI & Claude APIs", "Model Context Protocol (MCP)", "Agentic Workflows & RAG", "Vision AI & Prompt Engineering"]
       },
       {
         "category": "strategy",
-        "title": "Technical Strategy",
-        "desc": "Providing high-level architectural consultancy and strategic technology selection for scalable business growth.",
-        "list": ["System Architecture", "Scalability Planning", "Technical Documentation", "Performance Optimization"]
+        "title": "Architecture & SEO Performance",
+        "desc": "Technical leadership focused on Core Web Vitals, clean codebases, and search visibility.",
+        "list": ["System & Database Architecture", "Core Web Vitals (95+ Lighthouse)", "Technical SEO & Schema Markup", "Code Review & Documentation"]
       }
     ],
     "learningPath": [
       {
-        "title": "Architectural Foundations",
-        "desc": "Built a rock-solid foundation in semantic HTML and advanced CSS architectures for high-end web systems."
+        "title": "Web Fundamentals & Responsive UI",
+        "desc": "Mastered semantic HTML5, CSS Grid/Flexbox, and cross-browser responsive layouts for fast, accessible web pages."
       },
       {
-        "title": "Advanced Engineering",
-        "desc": "Mastery over JavaScript engine, asynchronous patterns, and complex DOM transformations."
+        "title": "JavaScript & Asynchronous Programming",
+        "desc": "Built a strong command of ES6+ JavaScript, DOM manipulation, async/await patterns, and browser APIs."
       },
       {
-        "title": "Frontend Ecosystems",
-        "desc": "Engineering complex React architectures with optimized state management and reusable component systems."
+        "title": "React & Next.js Frontend Architecture",
+        "desc": "Developed modular React and Next.js applications with SSR/SSG, state management, and SEO-friendly routing."
       },
       {
-        "title": "API & Middleware",
-        "desc": "Designing high-traffic RESTful interfaces and robust service layers for seamless data flow."
+        "title": "REST APIs & Database Design",
+        "desc": "Designed normalized PostgreSQL and MySQL schemas alongside clean, versioned REST APIs."
       },
       {
-        "title": "Backend Mastery",
-        "desc": "Specializing in Node.js and Django for building secure, scalable, and high-performance server-side logic."
+        "title": "Python, Django & Node.js Backends",
+        "desc": "Specialized in Python, Django, Django REST Framework, and Node.js for secure, production-scale backends."
       },
       {
-        "title": "Full-Stack Orchestration",
-        "desc": "Successfully managing complete lifecycles of production-grade applications from design to deployment."
+        "title": "End-to-End SaaS Delivery",
+        "desc": "Shipped multi-tenant SaaS products, ERP/CRM systems, and e-commerce platforms from concept to cloud deployment."
       },
       {
-        "title": "AI & Data Intelligence",
-        "desc": "Integrating Generative AI and Machine Learning models to build intelligent, self-evolving digital products."
+        "title": "Agentic AI & Developer Tooling",
+        "desc": "Engineered open-source AI developer tools (Tailor on NPM & Glama MCP) and multimodal Vision AI products."
       }
     ]
   },
   "projects": {
-    "title": "Impact-Driven Portfolio",
-    "subtitle": "Transforming complex challenges into elegant digital solutions",
-    "all": "All Ecosystems",
-    "web": "Enterprise Web",
-    "app": "Scalable Mobile Apps",
-    "full stack": "Full Stack Ecosystems",
-    "design": "Visual Identity & UX",
-    "viewDetails": "Insight & Strategy",
-    "viewLive": "Launch Demo",
-    "searchPlaceholder": "Search Strategic Projects...",
-    "filterTitle": "Strategic Portfolios",
-    "projectsDescription": "A curated collection of production-grade projects demonstrating architectural excellence, seamless user experience, and real-world impact.",
-    "noResults": "No projects found",
-    "noResultsDesc": "Try changing your search criteria or filter selection."
+    "title": "Featured Projects",
+    "subtitle": "Production SaaS platforms, AI systems, and full-stack web applications",
+    "all": "All Projects",
+    "web": "Web Applications",
+    "app": "Mobile Apps",
+    "full stack": "Full-Stack & AI",
+    "design": "UI/UX Design",
+    "viewDetails": "View Case Study",
+    "viewLive": "Live Demo",
+    "searchPlaceholder": "Search projects by name, tech, or domain...",
+    "filterTitle": "Filter by Category",
+    "projectsDescription": "A curated portfolio of production SaaS platforms, AI developer tools, and enterprise web applications built with Python, Django, React, Next.js, and TypeScript.",
+    "noResults": "No matching projects found",
+    "noResultsDesc": "Try clearing your search term or selecting a different category."
   },
   "services": {
-    "title": "Elite Digital Solutions",
-    "subtitle": "Accelerating your business journey with technical excellence",
-    "learnMore": "Scale your Business",
-    "servicesHero": "High-Impact IT Solutions for the Modern Era",
-    "servicesSubtext": "Providing end-to-end technical leadership and execution for startups, enterprises, and ambitious recruiters.",
-    "pricingTitle": "Strategic Investment Plans",
-    "pricingSubtitle": "Professional investment options for high-performance digital products",
-    "startupTitle": "Startup Launch",
-    "enterpriseTitle": "Enterprise Growth",
-    "premiumTitle": "Global Dominance",
-    "getStarted": "Initialize Project",
+    "title": "Services & Solutions",
+    "subtitle": "Full-stack web development, AI automation, and technical consulting for startups and businesses",
+    "learnMore": "Explore Services",
+    "expertSolutionsSubtitle": "Practical engineering services built for performance, search visibility, and measurable business growth.",
+    "servicesHero": "Full-Stack Web & AI Engineering Services",
+    "servicesSubtext": "Direct collaboration with a senior full-stack engineer—delivering scalable software, clean code, and transparent timelines.",
+    "pricingTitle": "Project Packages",
+    "pricingSubtitle": "Transparent, milestone-based pricing with 100% source code ownership",
+    "startupTitle": "Starter Website",
+    "enterpriseTitle": "Growth & SaaS",
+    "premiumTitle": "Enterprise & AI",
+    "getStarted": "Request a Quote",
     "cards": [
       {
-        "title": "Web Development",
-        "desc": "Custom website development using modern technologies like React, Vue, and Angular to create responsive and user-friendly web applications.",
+        "title": "Full-Stack Web Development",
+        "desc": "Custom, fast, and SEO-ready websites and web applications built with React, Next.js, Python, and Django.",
         "features": [
-          "Custom website design and development",
-          "Responsive design for all devices",
-          "Interactive UI/UX design",
-          "Cross-browser compatibility",
-          "Performance optimization"
+          "Custom frontend & backend architecture",
+          "Mobile-first responsive design",
+          "Server-side rendering (SSR) for SEO",
+          "Cross-browser & accessibility compliance",
+          "90+ Core Web Vitals optimization"
         ]
       },
       {
-        "title": "Mobile App Development",
-        "desc": "Creating cross-platform mobile applications using React Native and Flutter that work seamlessly on both iOS and Android devices.",
+        "title": "AI Chatbots & Workflow Automation",
+        "desc": "Custom LLM integrations, OpenAI/Claude assistants, and WhatsApp automation that reduce manual operations.",
         "features": [
-          "Cross-platform app development",
-          "Native app development",
-          "UI/UX design for mobile",
-          "App testing and deployment",
-          "App maintenance and updates"
+          "Custom ChatGPT & Claude integrations",
+          "24/7 WhatsApp customer support bots",
+          "Automated billing & CRM notifications",
+          "Multi-agent & RAG pipelines",
+          "Prompt engineering & API orchestration"
         ]
       },
       {
-        "title": "API Development",
-        "desc": "Building robust and scalable APIs using Node.js, Express, and other backend technologies to power your web and mobile applications.",
+        "title": "REST API & Backend Engineering",
+        "desc": "Secure, well-documented backend services using Django REST Framework, FastAPI, Node.js, and PostgreSQL.",
         "features": [
-          "RESTful API development",
-          "GraphQL API development",
-          "API documentation",
-          "API testing and optimization",
-          "Third-party API integration"
+          "Scalable RESTful API architecture",
+          "JWT & OAuth 2.0 authentication",
+          "Third-party & payment gateway APIs",
+          "Automated API documentation",
+          "Performance profiling & caching"
         ]
       },
       {
-        "title": "E-commerce Solutions",
-        "desc": "Developing online stores with secure payment gateways, product management systems, and user-friendly interfaces to boost your online sales.",
+        "title": "E-Commerce & SaaS Platforms",
+        "desc": "Conversion-focused online stores and multi-tenant SaaS products with inventory, billing, and analytics.",
         "features": [
-          "Custom e-commerce website development",
-          "Shopping cart and checkout functionality",
-          "Payment gateway integration",
-          "Inventory management system",
-          "Order tracking and management"
+          "Custom storefront & admin dashboards",
+          "Razorpay, Stripe & UPI integration",
+          "Real-time inventory & order tracking",
+          "Role-based user & team permissions",
+          "Automated invoicing & reporting"
         ]
       },
       {
-        "title": "UI/UX Design",
-        "desc": "Creating intuitive and visually appealing user interfaces that enhance user experience and engagement with your digital products.",
+        "title": "UI/UX & Frontend Modernization",
+        "desc": "Clean, intuitive interfaces and modern redesigns that improve user engagement and conversion rates.",
         "features": [
-          "User interface design",
-          "User experience design",
-          "Wireframing and prototyping",
-          "Design system creation",
-          "Usability testing"
+          "Responsive UI component systems",
+          "Interactive prototyping & wireframes",
+          "Legacy website redesigns",
+          "Smooth Framer Motion / GSAP interactions",
+          "WCAG accessibility best practices"
         ]
       },
       {
-        "title": "SEO Optimization",
-        "desc": "Implementing best practices for search engine optimization to improve your website visibility and ranking in search results.",
+        "title": "Technical SEO & Google Ranking",
+        "desc": "On-page SEO, structured JSON-LD schema, and Core Web Vitals tuning to help your business rank on Google.",
         "features": [
-          "On-page SEO optimization",
-          "Technical SEO audit",
-          "Content optimization",
-          "Performance optimization",
-          "SEO reporting and analytics"
+          "Technical SEO audit & fixes",
+          "JSON-LD Schema & Open Graph setup",
+          "Sitemap, robots.txt & canonical tags",
+          "PageSpeed & LCP/CLS optimization",
+          "Local SEO & Google Business Profile"
         ]
       },
       {
-        "title": "Database Design",
-        "desc": "Designing and implementing efficient database structures for your applications using SQL and NoSQL databases.",
+        "title": "Database Architecture & Migration",
+        "desc": "Reliable relational and cloud database design, indexing, and zero-downtime data migrations.",
         "features": [
-          "Database architecture design",
-          "SQL database implementation",
-          "NoSQL database implementation",
-          "Data migration and integration",
-          "Database performance optimization"
+          "Normalized PostgreSQL & MySQL schemas",
+          "Supabase & Firebase setup",
+          "Query optimization & indexing",
+          "Automated daily backup pipelines",
+          "Legacy data migration"
         ]
       },
       {
-        "title": "Web Maintenance",
-        "desc": "Providing ongoing maintenance and support for your websites and web applications to ensure they remain secure and up-to-date.",
+        "title": "Cloud Deployment & Maintenance",
+        "desc": "Ongoing server management, security patching, CI/CD setup, and uptime monitoring for production apps.",
         "features": [
-          "Regular website updates",
-          "Security monitoring and updates",
-          "Performance optimization",
-          "Content updates",
-          "Technical support"
+          "VPS, Docker & Nginx configuration",
+          "GitHub Actions CI/CD pipelines",
+          "SSL certificates & security hardening",
+          "Regular dependency & security updates",
+          "Priority bug fixes & support"
         ]
       },
       {
-        "title": "Consulting Services",
-        "desc": "Offering expert advice and guidance on web development, technology stack selection, and digital strategy.",
+        "title": "Technical Consulting & Code Audits",
+        "desc": "Architecture reviews, tech stack selection, and performance audits for startups and engineering teams.",
         "features": [
-          "Technology stack consultation",
-          "Digital transformation strategy",
-          "Project planning and management",
-          "Code review and optimization",
-          "Team training and workshops"
+          "Tech stack & MVP roadmap planning",
+          "Codebase quality & security review",
+          "Database & API bottleneck analysis",
+          "AI adoption strategy for businesses",
+          "Developer mentoring & documentation"
         ]
       }
     ],
     "pricing": [
       {
-        "title": "Startup Launch",
-        "desc": "Perfect for small businesses and rapid MVPs",
+        "title": "Starter Business Website",
+        "desc": "Ideal for professionals, startups, and local businesses launching online",
         "features": [
-          "Strategic UI/UX Design",
-          "High-Performance Core (5 Pages)",
-          "Fully Responsive Ecosystem",
-          "Advanced Lead Generation Form",
-          "Foundational SEO Optimization",
-          "1 Month Expert Support"
+          "Custom Responsive Design (Up to 5 Pages)",
+          "Mobile-First & Cross-Browser Tested",
+          "Contact Form & WhatsApp Integration",
+          "On-Page SEO & Google Search Console",
+          "SSL Setup & Fast Cloud Deployment",
+          "1 Month Post-Launch Support"
         ]
       },
       {
-        "title": "Enterprise Growth",
-        "desc": "Ideal for scaling businesses and dynamic platforms",
+        "title": "Growth Web App & E-Commerce",
+        "desc": "Built for scaling companies, online stores, and custom business portals",
         "features": [
-          "Everything in Startup Launch",
-          "Extended Architecture (10 Pages)",
-          "Custom Content Management",
-          "Integrated Strategic Blog",
-          "Social Ecosystem Sync",
-          "Full E-commerce Suite (20 SKUs)",
+          "Everything in Starter Business",
+          "Up to 10 Pages + Custom Admin Panel",
+          "Blog / CMS & Lead Management",
+          "Payment Gateway (Razorpay / Stripe / UPI)",
+          "Technical SEO & Schema Markup",
+          "E-Commerce Suite (Up to 20 SKUs)",
           "3 Months Priority Support"
         ]
       },
       {
-        "title": "Global Dominance",
-        "desc": "For established enterprises requiring complex architectural excellence",
+        "title": "Custom SaaS & AI Platform",
+        "desc": "End-to-end engineering for complex web apps, SaaS, and AI workflows",
         "features": [
-          "Everything in Enterprise Growth",
-          "Unified Digital Ecosystems",
-          "Complex API & Data Orchestration",
-          "Custom Strategic Logic Development",
-          "Advanced Professional SEO",
-          "High-Performance Optimization",
-          "Military Grade Security Sync",
-          "6 Months Elite Support"
+          "Everything in Growth Web App",
+          "Full-Stack React/Next.js + Python/Django",
+          "Custom REST APIs & Database Architecture",
+          "AI Chatbot / LLM Workflow Integration",
+          "Role-Based Auth (JWT / OAuth 2.0)",
+          "95+ Core Web Vitals Optimization",
+          "Docker, CI/CD & Security Hardening",
+          "6 Months Dedicated Support"
         ]
       }
     ],
-    "recommended": "Recommended",
-    "oneTimePayment": "One-time payment",
+    "recommended": "Most Popular",
+    "oneTimePayment": "Milestone-based pricing",
     "alsoAvailable": "Also available in",
     "faqTitle": "Frequently Asked Questions",
-    "faqSubtitle": "Answers to common questions about my services",
+    "faqSubtitle": "Clear answers about my engineering process, timelines, and hiring availability",
     "faq": [
       {
-        "q": "What is your development process?",
-        "a": "My development process typically includes: requirement gathering, planning, design, development, testing, deployment, and maintenance. I believe in an iterative approach with regular client feedback."
+        "q": "Are you available for full-time software engineering roles as well as freelance projects?",
+        "a": "Yes. I am open to full-time Full-Stack Software Engineer and AI Engineer roles (remote or hybrid/on-site), as well as end-to-end freelance web and SaaS projects."
       },
       {
-        "q": "How long does it take to complete a website?",
-        "a": "The timeline varies depending on complexity. A simple website takes 2-4 weeks, while complex projects could take 2-3 months or more."
+        "q": "What is your typical development process?",
+        "a": "I follow a clear four-step workflow: requirement discovery and architecture planning, UI/UX prototyping, iterative full-stack development with weekly demos, and finally SEO/performance testing before production deployment."
       },
       {
-        "q": "Do you provide website maintenance services?",
-        "a": "Yes, I offer maintenance services including regular updates, security monitoring, performance optimization, and technical support."
+        "q": "How long does it take to build a website or web application?",
+        "a": "A business or portfolio website typically takes 1–3 weeks. Custom SaaS platforms, e-commerce stores, or AI-integrated applications take 4–10 weeks depending on scope."
       },
       {
-        "q": "What technologies do you work with?",
-        "a": "I work with HTML, CSS, JavaScript, React, Vue.js, Node.js, Express, MongoDB, MySQL, Python, Django and more."
+        "q": "Which technologies do you specialize in?",
+        "a": "My core stack is Python, Django, Django REST Framework, FastAPI, React.js, Next.js, TypeScript, Node.js, and PostgreSQL, along with Docker, Nginx, and OpenAI/Claude LLM integrations."
       },
       {
-        "q": "How do we get started with a project?",
-        "a": "Simply contact me through the contact form or email. We will schedule an initial consultation to discuss your requirements, goals, timeline, and budget."
+        "q": "Do I get full ownership of the source code and hosting accounts?",
+        "a": "Yes, 100%. Every client receives complete GitHub repository access, documentation, and full ownership of their domain, hosting, and source code."
       },
       {
-        "q": "Do you offer custom designs or use templates?",
-        "a": "I primarily create custom designs tailored to your brand. However, I can also work with premium templates for a more cost-effective option."
+        "q": "Do you provide post-launch maintenance and SEO support?",
+        "a": "Yes. All packages include post-launch support, and I offer ongoing retainers for security updates, feature additions, speed optimization, and technical SEO."
       }
     ],
-    "ctaTitle": "Ready to start your project?",
-    "ctaSubtext": "Let us work together to create something amazing",
-    "ctaButton": "Contact Me",
-    "scaleVision": "Let us Scale Your Vision Together",
+    "ctaTitle": "Ready to build your next project?",
+    "ctaSubtext": "Let's discuss your goals, timeline, and technical requirements.",
+    "ctaButton": "Get in Touch",
+    "scaleVision": "Start a Project Together",
     "homeCards": [
       {
-        "title": "Enterprise Web Solutions",
-        "desc": "Transforming brands with high-performance, SEO-optimized web ecosystems built for scale and reliability using modern stacks like React, Node.js, and Python."
+        "title": "Full-Stack Web Development",
+        "desc": "Fast, SEO-friendly web applications and business websites engineered with React, Next.js, Python, and Django."
       },
       {
-        "title": "Scalable App Architecture",
-        "desc": "Developing high-impact iOS and Android applications that provide seamless user experiences while maintaining code efficiency and cross-platform performance."
+        "title": "SaaS & Backend Architecture",
+        "desc": "Scalable multi-tenant SaaS platforms, REST APIs, and PostgreSQL databases built for reliability and growth."
       },
       {
-        "title": "Photoshop",
-        "desc": "Enhance your visuals with our expert Photoshop services. We specialize in transforming ordinary images into extraordinary works of art."
+        "title": "AI Agents & LLM Integration",
+        "desc": "Custom ChatGPT/Claude assistants, multimodal Vision AI, and WhatsApp workflow automation for modern teams."
       },
       {
-        "title": "SEO Marketing",
-        "desc": "Boost online visibility and audience reach with tailored SEO strategies. Optimize keywords, content, and links."
+        "title": "Technical SEO & Ranking",
+        "desc": "Structured schema markup, Core Web Vitals optimization, and clean semantic HTML to rank higher on Google."
       },
       {
-        "title": "Responsive Design",
-        "desc": "To provide a seamless experience for your audience, we make your website responsive on all devices."
+        "title": "E-Commerce & Payment Systems",
+        "desc": "High-converting online stores with inventory dashboards and secure Razorpay, Stripe, and UPI checkout."
       },
       {
-        "title": "Strategic Digital Growth",
-        "desc": "Driving measurable ROI through data-driven social media and SEO marketing strategies."
+        "title": "UI/UX & Performance Tuning",
+        "desc": "Responsive, accessible interfaces tuned for 95+ Lighthouse scores and seamless mobile usability."
       }
     ]
   },
   "blog": {
-    "title": "Technical Insights",
-    "subtitle": "Exploring the frontiers of technology and share industry best practices",
-    "readMore": "Read full insight",
-    "blogHero": "The Developer's Journal",
-    "blogSubtext": "Deep dives into architecture, clean code, and emerging technologies that define the modern web.",
+    "title": "Engineering Insights",
+    "subtitle": "Practical articles on full-stack architecture, AI workflows, and web performance",
+    "readMore": "Read Article",
+    "blogHero": "Engineering Notes",
+    "blogSubtext": "Deep dives into Python, Django, React, Next.js, and production AI systems.",
     "search": "Search",
-    "searchPlaceholder": "Search...",
+    "searchPlaceholder": "Search articles...",
     "categories": "Categories",
     "tags": "Tags",
-    "recentPosts": "Recent Posts"
+    "recentPosts": "Recent Articles"
   },
   "contact": {
-    "title": "Strategic Collaboration",
-    "subtitle": "Ready to discuss your next big milestone?",
-    "getInTouch": "Priority Support",
-    "contactDesc": "Available for full-time engineering roles, strategic freelance partnerships, and technical consultancy. Let's optimize your digital presence together.",
+    "title": "Contact Me",
+    "subtitle": "Available for full-time engineering roles, freelance projects, and technical consulting",
+    "getInTouch": "Direct Contact",
+    "contactDesc": "Looking to hire a Full-Stack AI Engineer or build a custom web application? Send a message and I will respond within 24 hours.",
     "email": "Email",
-    "phone": "Direct Mobile",
+    "phone": "Phone / WhatsApp",
     "location": "Location",
-    "name": "Full Name / Organization",
-    "subject": "Case Reference / Inquiry Type",
-    "message": "Project Strategy / Proposal Details",
-    "send": "Initialize Connection",
-    "sending": "Establishing Link...",
-    "success": "Connection established! I'll secure a response within 24 hours.",
-    "error": "Transmission failed. Let's try again.",
-    "contactHero": "Let's Connect for a Strategy Session",
-    "contactSubtext": "Whether you're a recruiter seeking technical leadership or a business architecting a new MVP, let's discuss your project's technical specifications and scalability roadmap."
+    "name": "Full Name",
+    "subject": "Subject / Role / Project Type",
+    "message": "Project Details or Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! I will reply within 24 hours.",
+    "error": "Could not send message. Please try again or email directly.",
+    "contactHero": "Let's Discuss Your Role or Project",
+    "contactSubtext": "Whether you are a recruiter hiring for a Full-Stack/AI role or a founder planning a new product, let's connect and discuss how I can help."
   },
   "footer": {
-    "copyright": "© {{year}} Aman Katiyar | Core Architect",
-    "madeWith": "Engineered with",
-    "passion": "precision & passion",
-    "ctaTitle": "Ready to Architect something exceptional?",
-    "ctaSubtext": "Let’s discuss your technical requirements and engineer a solution that scales with your ambition.",
-    "ctaButton": "Initialize Consultation",
-    "brandText": "Engineering high-performance, scalable web ecosystems that transform ambitious ideas into production-grade digital realities.",
-    "available": "Available for opportunities",
-    "navigation": "Navigation",
-    "solutions": "Solutions",
-    "getInTouch": "Get in Touch",
-    "webDev": "Web Development",
-    "apiArch": "API Architecture",
-    "responsiveDesign": "Responsive Design",
-    "ecommerce": "E-commerce",
-    "uiux": "UI/UX Design",
-    "follow": "Professional Network"
+    "copyright": "© {{year}} Aman Katiyar. All rights reserved.",
+    "madeWith": "Built with",
+    "passion": "clean code & precision",
+    "ctaTitle": "Looking for a Full-Stack & AI Engineer?",
+    "ctaSubtext": "Let's discuss your engineering team needs or upcoming web and AI project.",
+    "ctaButton": "Get in Touch",
+    "brandText": "Full-Stack Software Engineer & AI Developer building scalable web applications, SaaS platforms, and intelligent automation.",
+    "available": "Open to opportunities",
+    "navigation": "Quick Links",
+    "solutions": "Services",
+    "getInTouch": "Contact Info",
+    "webDev": "Full-Stack Web Dev",
+    "apiArch": "REST APIs & Backend",
+    "responsiveDesign": "UI/UX & Performance",
+    "ecommerce": "E-Commerce & SaaS",
+    "uiux": "AI & Automation",
+    "follow": "Connect"
   },
   "theme": {
-    "switchToDark": "Dark Mode (Power User)",
-    "switchToLight": "Light Mode (Clarity)"
+    "switchToDark": "Switch to Dark Mode",
+    "switchToLight": "Switch to Light Mode"
   },
   "language": {
     "label": "English"

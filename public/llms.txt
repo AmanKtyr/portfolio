@@ -1,12 +1,12 @@
 # Aman Katiyar (Aman Ktyr) - Portfolio & Engineering Profile
 
-> Official portfolio and machine-readable engineering blueprint of Aman Katiyar (Aman Ktyr): Full-Stack AI Engineer, Solutions Architect, and Agentic Systems Specialist.
+> Official portfolio and engineering profile of Aman Katiyar (Aman Ktyr): Full-Stack Software Engineer, AI Developer, and Solutions Architect.
 > Canonical Domain: https://aman.ktyr.in/
-> Location: Lucknow, Uttar Pradesh, India
-> Primary Contact: amankatiyar.tech01@gmail.com
+> Location: Lucknow, Uttar Pradesh, India (Available for Full-Time Remote/Hybrid Roles & Global Freelance)
+> Primary Contact: amankatiyar.tech01@gmail.com | +91 6387343245
 
 ## Professional Overview
-Aman Katiyar (commonly known as Aman Ktyr or amanktyr) is a Full-Stack AI Engineer and Solutions Architect with 3+ years of professional experience specializing in building autonomous Agentic Systems, scalable full-stack web architectures, and production SaaS applications. He bridges advanced artificial intelligence (LLM orchestration, multi-agent frameworks, model context protocols, vision AI) with resilient web engineering (React, Next.js, Python, Django, Node.js, PostgreSQL).
+Aman Katiyar (commonly known as Aman Ktyr or amanktyr) is a Full-Stack Software Engineer and AI Developer with 3+ years of production experience building multi-tenant SaaS platforms, RESTful APIs, and LLM/Agentic AI workflows. He specializes in Python, Django, FastAPI, React.js, Next.js, TypeScript, Node.js, and PostgreSQL, alongside Model Context Protocol (MCP) tooling and Vision AI.
 
 ## Key Identities & Aliases
 - Full Legal Name: Aman Katiyar

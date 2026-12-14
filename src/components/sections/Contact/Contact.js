@@ -34,11 +34,11 @@ const Contact = () => {
 
   const validateForm = () => {
     const newErrors = {};
-    if (!formData.name.trim()) newErrors.name = 'Name REQUIRED';
-    if (!formData.email.trim()) newErrors.email = 'Email REQUIRED';
-    else if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(formData.email)) newErrors.email = 'INVALID_FORMAT';
-    if (!formData.subject.trim()) newErrors.subject = 'Subject REQUIRED';
-    if (!formData.message.trim()) newErrors.message = 'Message REQUIRED';
+    if (!formData.name.trim()) newErrors.name = 'Please enter your name';
+    if (!formData.email.trim()) newErrors.email = 'Please enter your email address';
+    else if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(formData.email)) newErrors.email = 'Please enter a valid email address';
+    if (!formData.subject.trim()) newErrors.subject = 'Please enter a subject';
+    if (!formData.message.trim()) newErrors.message = 'Please enter your message';
     return newErrors;
   };
 
@@ -50,7 +50,7 @@ const Contact = () => {
     setIsSubmitting(true);
     const whatsappNumber = '916387343245';
     const { name, email, subject, message } = formData;
-    const whatsappMessage = `*NEW_MESSAGE_RELAYED*%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Subject:* ${subject}%0A*Message:* ${message}`;
+    const whatsappMessage = `*PORTFOLIO INQUIRY*%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Subject:* ${subject}%0A*Message:* ${message}`;
     
     window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, '_blank');
     
@@ -61,10 +61,10 @@ const Contact = () => {
   };
 
   const contactDetails = [
-    { icon: <FaEnvelope />, label: 'SYSTEM_EMAIL', value: 'amankatiyar.tech01@gmail.com', href: 'mailto:amankatiyar.tech01@gmail.com' },
-    { icon: <FaPhone />, label: 'DIRECT_LINE', value: '+91 6387343245', href: 'tel:+916387343245' },
-    { icon: <FaWhatsapp />, label: 'SECURE_WHATSAPP', value: '+91 6387343245', href: 'https://wa.me/916387343245' },
-    { icon: <FaMapMarkerAlt />, label: 'DEPLOYMENT_ZONE', value: 'Lucknow, UP, India', href: null },
+    { icon: <FaEnvelope />, label: 'Email', value: 'amankatiyar.tech01@gmail.com', href: 'mailto:amankatiyar.tech01@gmail.com' },
+    { icon: <FaPhone />, label: 'Phone', value: '+91 6387343245', href: 'tel:+916387343245' },
+    { icon: <FaWhatsapp />, label: 'WhatsApp', value: '+91 6387343245', href: 'https://wa.me/916387343245' },
+    { icon: <FaMapMarkerAlt />, label: 'Location', value: 'Lucknow, UP, India', href: null },
   ];
 
   const socials = [
@@ -87,10 +87,9 @@ const Contact = () => {
         <ContactContent>
           <ContactInfo>
             <InfoHeader>
-              <h3>Establish <span>Connection</span></h3>
+              <h3>Let's Work <span>Together</span></h3>
               <p>
-                Engineer your next big milestone with a strategic partner. 
-                Available for high-stakes collaborations and enterprise solutions.
+                Open to full-time Full-Stack &amp; AI Engineer roles, freelance web applications, and technical consulting.
               </p>
             </InfoHeader>
 
@@ -130,65 +129,65 @@ const Contact = () => {
 
             <ConnectionStatus>
               <div className="dot"></div>
-              <span>SYSTEM_STATUS: SECURE_AND_ACTIVE</span>
+              <span>Available for Hire &amp; Consulting</span>
             </ConnectionStatus>
           </ContactInfo>
 
           <ContactForm onSubmit={handleSubmit}>
             <div className="form-header">
-              <h4>&lt;SECURE_RELAY&gt;</h4>
-              <span>Transmission_Latency: Optimized</span>
+              <h4>Send a Direct Message</h4>
+              <span>Typical reply: under 24 hours</span>
             </div>
 
             <div className="form-group">
-              <label>Origin Name</label>
+              <label>Full Name</label>
               <input 
                 type="text" 
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="Ex: John Doe"
+                placeholder="e.g. Rahul Sharma"
               />
               {errors.name && <span className="error-msg">{errors.name}</span>}
             </div>
 
             <div className="form-group">
-              <label>Link Endpoint (Email)</label>
+              <label>Email Address</label>
               <input 
                 type="email" 
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="Ex: john@enterprise.com"
+                placeholder="e.g. rahul@company.com"
               />
               {errors.email && <span className="error-msg">{errors.email}</span>}
             </div>
 
             <div className="form-group">
-              <label>Subject Header</label>
+              <label>Subject / Inquiry Type</label>
               <input 
                 type="text" 
                 name="subject"
                 value={formData.subject}
                 onChange={handleChange}
-                placeholder="Project_Proposal_V1"
+                placeholder="Full-Time Role, SaaS MVP, or Website Inquiry"
               />
               {errors.subject && <span className="error-msg">{errors.subject}</span>}
             </div>
 
             <div className="form-group">
-              <label>Payload Message</label>
+              <label>Project Details or Message</label>
               <textarea 
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Describe your architectural requirements..."
+                placeholder="Tell me about the role, project scope, or timeline..."
               />
               {errors.message && <span className="error-msg">{errors.message}</span>}
             </div>
 
             <button type="submit" className="submit-btn" disabled={isSubmitting}>
-              {isSubmitting ? 'TRANSMITTING...' : 'INITIALIZE CONNECTION'}
+              {isSubmitting ? 'SENDING...' : 'SEND MESSAGE'}
               <FaPaperPlane />
             </button>
           </ContactForm>

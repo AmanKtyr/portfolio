@@ -15,8 +15,8 @@ const Home = () => {
     <>
       <Meta 
         title="Home" 
-        description="Official portfolio of Aman Katiyar (Aman Ktyr), a Full-Stack AI Engineer & Solutions Architect specializing in Agentic Systems, Web Architecture, React, Next.js, and Python/Django." 
-        keywords="Aman Katiyar, Aman Ktyr, amanktyr, Aman, Full-Stack AI Engineer, Solutions Architect, Agentic Systems, React Developer, Django Developer, Next.js, Python Full Stack, Lucknow, India, Developer Portfolio"
+        description="Aman Katiyar (Aman Ktyr) — Full-Stack Software Engineer & AI Developer specializing in Python, Django, React, Next.js, SaaS platforms, and AI automation. Available for hire." 
+        keywords="Aman Katiyar, Aman Ktyr, amanktyr, Full-Stack Software Engineer, AI Developer, Python Django Developer, React Next.js Developer, Hire Software Engineer, Freelance Web Developer Lucknow, India"
         url="https://aman.ktyr.in/"
       />
 

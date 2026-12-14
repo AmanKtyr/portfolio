@@ -52,9 +52,9 @@ const ProjectsPage = () => {
   return (
     <>
       <Meta 
-        title="Featured Projects & Systems" 
-        description="Explore production software and AI ecosystems engineered by Aman Katiyar (Aman Ktyr): FitStack Gym SaaS, LoveNest AI, Caption Brain AI, SimplyJob portal, GurukulSetu ERP, and more." 
-        keywords="Aman Katiyar projects, Aman Ktyr portfolio, FitStack SaaS, LoveNest AI, Caption Brain AI, SimplyJob, GurukulSetu, Full-Stack projects, React projects, Django projects"
+        title="Projects & Case Studies" 
+        description="Browse production web apps, SaaS products, and AI tools built by Aman Katiyar: Tailor MCP Framework, FitStack Gym SaaS, LoveNest AI, Caption Brain AI, SimplyJob, and GurukulSetu." 
+        keywords="Aman Katiyar projects, Tailor AI coding agent, FitStack SaaS, LoveNest AI, Caption Brain AI, SimplyJob portal, GurukulSetu ERP, React Django portfolio projects"
         url="https://aman.ktyr.in/projects"
       />
       <Header />

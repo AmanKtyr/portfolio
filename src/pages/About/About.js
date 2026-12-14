@@ -42,32 +42,32 @@ const AboutPage = () => {
   const { t } = useTranslation();
 
   const parameters = [
-    { label: 'System_Name', value: 'Aman Katiyar' },
-    { label: 'Link_Endpoint', value: 'amankatiyar.tech01@gmail.com' },
-    { label: 'Deploy_Region', value: 'Lucknow, UP, India' },
-    { label: 'Core_Logic', value: 'Full-Stack Architect' },
+    { label: 'Full Name', value: 'Aman Katiyar' },
+    { label: 'Email', value: 'amankatiyar.tech01@gmail.com' },
+    { label: 'Location', value: 'Lucknow, UP, India' },
+    { label: 'Role', value: 'Full-Stack & AI Engineer' },
   ];
 
   const operatives = [
-    { label: 'Web_Architecture', icon: <FaCode /> },
-    { label: 'Enterprise_Systems', icon: <FaLaptopCode /> },
-    { label: 'AI_Agent_Logic', icon: <FaBrain /> },
-    { label: 'Resilient_Security', icon: <FaShieldAlt /> },
+    { label: 'Full-Stack Web Apps', icon: <FaCode /> },
+    { label: 'SaaS & Enterprise Systems', icon: <FaLaptopCode /> },
+    { label: 'AI Agents & LLM APIs', icon: <FaBrain /> },
+    { label: 'API & Cloud Security', icon: <FaShieldAlt /> },
   ];
 
   const stats = [
-    { value: '3+', label: 'Strategic Years' },
-    { value: '35+', label: 'Ecosystems Shipped' },
-    { value: '20+', label: 'Enterprise Partners' },
-    { value: '10+', label: 'Tech Honors' },
+    { value: '3+', label: 'Years Experience' },
+    { value: '35+', label: 'Projects Delivered' },
+    { value: '20+', label: 'Clients & Partners' },
+    { value: '10+', label: 'Tech Certifications' },
   ];
 
   return (
     <>
       <Meta 
-        title="About & Career Blueprint" 
-        description="Explore the engineering journey and architectural blueprint of Aman Katiyar (Aman Ktyr). Over 3 years specializing in Full-Stack Engineering, Agentic Systems, and AI Solutions Architecture." 
-        keywords="About Aman Katiyar, Aman Ktyr bio, Aman Katiyar engineer, full-stack architect Lucknow, agentic AI engineer journey, software career"
+        title="About & Experience" 
+        description="Learn about Aman Katiyar (Aman Ktyr), a Full-Stack Software Engineer and AI Developer with 3+ years of experience in Python, Django, React, Next.js, and production SaaS systems." 
+        keywords="About Aman Katiyar, Aman Ktyr resume, Full-Stack Software Engineer Lucknow, Python Django Developer experience, AI Engineer India, B.Tech CSE"
         url="https://aman.ktyr.in/about"
       />
 
@@ -77,13 +77,13 @@ const AboutPage = () => {
           "@context": "https://schema.org",
           "@type": "AboutPage",
           "name": "About Aman Katiyar (Aman Ktyr)",
-          "description": "Architectural blueprint and career deep-dive of Full-Stack AI Engineer Aman Katiyar.",
+          "description": "Experience, technical background, and engineering career of Full-Stack Software Engineer & AI Developer Aman Katiyar.",
           "url": "https://aman.ktyr.in/about",
           "mainEntity": {
             "@type": "Person",
             "name": "Aman Katiyar",
             "alternateName": "Aman Ktyr",
-            "jobTitle": "Full-Stack AI Engineer & Solutions Architect",
+            "jobTitle": "Full-Stack Software Engineer & AI Developer",
             "url": "https://aman.ktyr.in"
           }
         })}
@@ -151,8 +151,8 @@ const AboutPage = () => {
             <NarrativeBio>
               <SectionHeading 
                 number="05"
-                title="Full-Stack Systems Architect &"
-                accent="AI Solutions Engineer"
+                title="Full-Stack Software Engineer &"
+                accent="AI Developer"
               />
               <motion.p
                 initial={{ opacity: 0, y: 30 }}
@@ -160,7 +160,7 @@ const AboutPage = () => {
                 transition={{ delay: 0.2 }}
                 viewport={{ once: true }}
               >
-                I am a full-stack developer with a passion for building beautiful and functional web applications. I have experience with a variety of technologies, including Next.js, Django, and Django REST API. I am always looking for new challenges and opportunities to learn and grow as a developer.
+                I am a Full-Stack Software Engineer and AI Developer with 3+ years of hands-on experience building production web applications, SaaS platforms, and RESTful APIs using Python, Django, Next.js, React, and PostgreSQL. I focus on writing clean, maintainable code and shipping reliable software that solves real business problems.
               </motion.p>
             </NarrativeBio>
 
@@ -216,46 +216,46 @@ const AboutPage = () => {
           <PillarsSection>
             <SectionHeading 
               number="06"
-              title="SYSTEMS"
-              accent="PHILOSOPHY"
-              subtitle="The foundational principles that drive every architectural decision I make."
+              title="ENGINEERING"
+              accent="PRINCIPLES"
+              subtitle="Core standards I follow on every production codebase."
             />
 
             <div className="pillars-grid">
               <PillarCard>
                 <div className="pillar-header">
                   <FaRocket className="icon" />
-                  <span className="tag">PRIORITY_01</span>
+                  <span className="tag">01 / SCALE</span>
                 </div>
-                <h4>Scalability First</h4>
-                <p>Architecting ecosystems that grow effortlessly. Every line of code is written with planetary-scale infrastructure in mind, ensuring your system remains robust under extreme load.</p>
+                <h4>Scalable Architecture</h4>
+                <p>Designing modular backends, indexed databases, and clean API contracts that handle growing traffic and feature complexity without painful rewrites.</p>
               </PillarCard>
 
               <PillarCard>
                 <div className="pillar-header">
                   <FaLock className="icon" />
-                  <span className="tag">ZERO_TRUST</span>
+                  <span className="tag">02 / SECURITY</span>
                 </div>
                 <h4>Security by Design</h4>
-                <p>Proactive protection is a standard, not an afterthought. I implement multi-layered hardening strategies to safeguard data integrity and secure your digital assets from day one.</p>
+                <p>Implementing strict input validation, role-based access control, JWT/OAuth 2.0 authentication, and OWASP security practices from day one.</p>
               </PillarCard>
 
               <PillarCard>
                 <div className="pillar-header">
                   <FaFingerprint className="icon" />
-                  <span className="tag">UX_ARCH</span>
+                  <span className="tag">03 / USABILITY</span>
                 </div>
-                <h4>Human-Centric Logic</h4>
-                <p>Bridging the gap between complex engineering and intuitive experience. I build architectures that treat user experience as a core technical performance metric.</p>
+                <h4>Performance &amp; UX</h4>
+                <p>Building fast, responsive, and accessible interfaces tuned for Core Web Vitals so users and search engines get an instant experience.</p>
               </PillarCard>
 
               <PillarCard>
                 <div className="pillar-header">
                   <FaBrain className="icon" />
-                  <span className="tag">AI_STRATEGY</span>
+                  <span className="tag">04 / AI</span>
                 </div>
-                <h4>Strategic Innovation</h4>
-                <p>Leveraging GenAI and Agentic systems to solve real-world business bottlenecks. I don't just follow trends; I engineer AI to drive measurable commercial impact.</p>
+                <h4>Practical AI Automation</h4>
+                <p>Integrating LLMs, Vision AI, and agentic workflows where they deliver measurable time savings and real product value—never hype for its own sake.</p>
               </PillarCard>
             </div>
           </PillarsSection>

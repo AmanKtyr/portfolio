@@ -2,9 +2,9 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 const Meta = ({ title, description, keywords, image, url }) => {
-  const siteTitle = "Aman Katiyar (Aman Ktyr) | Full-Stack AI Engineer & Solutions Architect";
-  const defaultDescription = "Portfolio of Aman Katiyar (Aman Ktyr), a Full-Stack AI Engineer specializing in Agentic Systems, Web Architecture, React, Next.js, and Python/Django. Explore projects and technical expertise.";
-  const defaultKeywords = "Aman Katiyar, Aman Ktyr, amanktyr, Aman, AI Engineer, Full-Stack Developer, Solutions Architect, Agentic Systems, React Developer, Django Developer, Web Architecture, Tech Strategy, Python developer, Lucknow, India, Developer Portfolio";
+  const siteTitle = "Aman Katiyar (Aman Ktyr) | Full-Stack Software Engineer & AI Developer";
+  const defaultDescription = "Portfolio of Aman Katiyar (Aman Ktyr), a Full-Stack Software Engineer & AI Developer specializing in Python, Django, React, Next.js, SaaS, and AI automation. Open to full-time roles and freelance projects.";
+  const defaultKeywords = "Aman Katiyar, Aman Ktyr, amanktyr, Full-Stack Software Engineer, AI Engineer, Python Django Developer, React Next.js Developer, Hire Full-Stack Developer, Freelance Web Developer India, SaaS Developer, Agentic AI, TypeScript, PostgreSQL, Lucknow";
   const defaultImage = "https://aman.ktyr.in/og-image.png";
   const defaultUrl = "https://aman.ktyr.in";
 

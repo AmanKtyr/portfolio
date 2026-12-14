@@ -100,7 +100,7 @@ const ProjectDetails = () => {
 
           <div className="container">
             <BackButton to="/projects">
-              <FaArrowLeft aria-hidden="true" /> BACK_TO_PROJECT_INDEX
+              <FaArrowLeft aria-hidden="true" /> Back to All Projects
             </BackButton>
 
             <ProjectHeader>
@@ -166,7 +166,7 @@ const ProjectDetails = () => {
                     <p>{project.date}</p>
                   </MetaItem>
                   <MetaItem>
-                    <h4>[FRAMEWORK_UNIT]</h4>
+                    <h4>Tech Stack</h4>
                     <div className="technologies">
                       {project.technologies.map((tech, index) => (
                         <span key={index}>{tech.toUpperCase()}</span>

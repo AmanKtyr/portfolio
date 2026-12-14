@@ -148,10 +148,10 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.7 }}
           >
             {[
-              { Icon: FaLaptopCode, name: "AI_DEVELOPMENT" },
-              { Icon: FaCode, name: "WEB_ARCHITECTURE" },
-              { Icon: FaServer, name: "AGENTIC_SYSTEMS" },
-              { Icon: FaRocket, name: "TECH_STRATEGY" }
+              { Icon: FaLaptopCode, name: "PYTHON_&_DJANGO" },
+              { Icon: FaCode, name: "REACT_&_NEXT.JS" },
+              { Icon: FaServer, name: "AI_&_MCP_AGENTS" },
+              { Icon: FaRocket, name: "SAAS_&_SEO" }
             ].map((tech, i) => (
               <TechBarItem key={i}>
                 <tech.Icon />

@@ -29,8 +29,8 @@ const Projects = () => {
         <SectionHeading 
           number="4"
           title="SELECTED"
-          accent="WORKS"
-          subtitle="A curated collection of digital experiences, ranging from AI-powered automation tools to high-performance web architectures. Each project reflects a commitment to clean code and user-centric design."
+          accent="PROJECTS"
+          subtitle="Production web applications, multi-tenant SaaS platforms, and AI developer tools built with Python, Django, React, Next.js, and TypeScript."
         />
 
         <ProjectsFilter>

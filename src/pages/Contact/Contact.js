@@ -13,9 +13,9 @@ const ContactPage = () => {
   return (
     <>
       <Meta 
-        title="Contact & Consultation" 
-        description="Get in touch with Aman Katiyar (Aman Ktyr) for software architecture, AI agent development, enterprise projects, or technical consulting. Located in Lucknow, India." 
-        keywords="Contact Aman Katiyar, Aman Ktyr email, Aman Katiyar contact, hire AI engineer Lucknow, software consultant India, amankatiyar.tech01@gmail.com"
+        title="Contact & Hire Aman Katiyar" 
+        description="Contact Aman Katiyar (Aman Ktyr) for full-time software engineering roles, freelance web & AI projects, or technical consulting. Based in Lucknow, India; available globally." 
+        keywords="Contact Aman Katiyar, Hire Aman Katiyar, Full-Stack Developer Lucknow, Hire AI Engineer India, amankatiyar.tech01@gmail.com, +91 6387343245"
         url="https://aman.ktyr.in/contact"
       />
 

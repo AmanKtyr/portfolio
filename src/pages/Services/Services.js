@@ -33,9 +33,9 @@ const Services = () => {
   return (
     <>
       <Meta 
-        title="Engineering Services & Solutions" 
-        description="Hire Aman Katiyar (Aman Ktyr) for AI Agent Development, Full-Stack Web Architecture, SaaS Engineering, and Technical Solutions Consulting." 
-        keywords="Hire Aman Katiyar, Aman Ktyr services, AI development consulting, full stack developer for hire, SaaS engineering, solutions architect India, custom React Django development"
+        title="Services & Freelance Hiring" 
+        description="Hire Aman Katiyar for full-stack web development (React, Next.js, Python, Django), custom SaaS platforms, AI chatbot automation, and technical SEO optimization." 
+        keywords="Hire Aman Katiyar, Freelance Full-Stack Developer, Python Django Freelancer, React Next.js Developer for Hire, AI Chatbot Developer, SaaS Development India, Technical SEO"
         url="https://aman.ktyr.in/services"
       />
 
@@ -44,14 +44,14 @@ const Services = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
-          "serviceType": "AI & Full-Stack Web Architecture",
+          "serviceType": "Full-Stack Web Development & AI Automation",
           "provider": {
             "@type": "Person",
             "name": "Aman Katiyar",
             "url": "https://aman.ktyr.in"
           },
           "areaServed": "Global",
-          "description": "AI Agent Development, Full-Stack SaaS Engineering, and Technical Solutions Architecture by Aman Katiyar."
+          "description": "Custom full-stack web applications, SaaS platforms, AI agent automation, and technical SEO by Aman Katiyar."
         })}
       </script>
 

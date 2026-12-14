@@ -57,7 +57,7 @@ const Services = () => {
                   <Link to="/services" className="btn-text">
                     {t('services.learnMore')} <FaArrowRight />
                   </Link>
-                  <span className="status">SECURE_LINK</span>
+                  <span className="status">PRODUCTION_READY</span>
                 </ServiceFooter>
               </ServiceCard>
             </motion.div>

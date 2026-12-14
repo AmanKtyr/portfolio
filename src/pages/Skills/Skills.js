@@ -82,9 +82,9 @@ const Skills = () => {
   return (
     <>
       <Meta 
-        title="Technical Skills & Architecture" 
-        description="Explore the technical stack and systems engineering capabilities of Aman Katiyar (Aman Ktyr), covering AI agent systems, Python, Django, React, Next.js, and cloud infrastructure." 
-        keywords="Aman Katiyar skills, Aman Ktyr tech stack, Python Django engineer, React Next.js developer, AI Agentic systems, system architecture, database engineering"
+        title="Technical Skills & Stack" 
+        description="Explore Aman Katiyar's technical stack: Python, Django, FastAPI, React.js, Next.js, TypeScript, PostgreSQL, Docker, CI/CD, and Agentic AI / LLM integrations." 
+        keywords="Aman Katiyar skills, Python Django developer, React Next.js developer, TypeScript, PostgreSQL, Docker, CI/CD, AI Engineer tech stack, full-stack developer skills"
         url="https://aman.ktyr.in/skills"
       />
       <Header />
