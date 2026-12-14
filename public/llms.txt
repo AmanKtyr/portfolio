@@ -21,7 +21,13 @@ Aman Katiyar (commonly known as Aman Ktyr or amanktyr) is a Full-Stack Software 
 
 ## Main Navigation & Canonical Links
 - [Home Overview](https://aman.ktyr.in/): Official portfolio homepage, featured architecture summary, and engineering stats
-- [Freelance Web Developer in Lucknow](https://aman.ktyr.in/freelance-web-developer-lucknow): Premier freelance web developer, AI engineer, and solutions architect serving Lucknow (Gomti Nagar, Hazratganj, Indira Nagar, Alambagh, Vibhuti Khand) and international clients. Specialized in high-performance websites (99+ Core Web Vitals), React/Next.js SaaS, Python/Django backends, and custom AI systems.
+- [Freelance Web Developer in Lucknow](https://aman.ktyr.in/freelance-web-developer-lucknow): Custom React/Next.js websites, WordPress, Python/Django SaaS, SEO/GMB, and AI automation in Lucknow (Gomti Nagar, Hazratganj, Indira Nagar, Vibhuti Khand).
+- [Freelance Web Developer in Kanpur](https://aman.ktyr.in/freelance-web-developer-kanpur): Custom web apps, coaching & EdTech portals (Kakadeo), B2B export sites (Panki), and local SEO in Kanpur.
+- [Freelance Web Developer in Noida](https://aman.ktyr.in/freelance-web-developer-noida): SaaS MVPs, React/Next.js, Python/Django, and AI automation for startups and IT firms in Noida Sector 62, Sector 63, Sector 18, and Noida Expressway.
+- [Freelance Web Developer in Gurugram](https://aman.ktyr.in/freelance-web-developer-gurugram): Funded startup MVPs, enterprise AI chatbots, and high-speed Next.js/Django apps for DLF Cyber City, Golf Course Road, and Udyog Vihar, Gurugram.
+- [Freelance Web Developer in Delhi NCR](https://aman.ktyr.in/freelance-web-developer-delhi): Custom web apps, WordPress/WooCommerce stores, Core Web Vitals optimization, and technical SEO across New Delhi, South Delhi, Connaught Place, Nehru Place, and Okhla.
+- [Freelance Full-Stack & AI Developer in Bengaluru](https://aman.ktyr.in/freelance-web-developer-bangalore): Contract full-stack & AI engineering (Python, Django, FastAPI, React, Next.js, MCP) for Koramangala, Indiranagar, HSR Layout, and Whitefield startups.
+- [Freelance Web & E-Commerce Developer in Mumbai](https://aman.ktyr.in/freelance-web-developer-mumbai): D2C e-commerce storefronts, fintech/B2B portals, and WhatsApp AI automation for BKC, Lower Parel, Andheri, and Powai.
 - [About Deep-Dive](https://aman.ktyr.in/about): Detailed engineering journey, technical philosophy, systems architecture, and career blueprint
 - [Skills Matrix](https://aman.ktyr.in/skills): Technical competencies, full-stack proficiencies, languages, frameworks, and database toolkit
 - [Project Showcase](https://aman.ktyr.in/projects): Full catalog of production SaaS platforms, AI engines, and enterprise web solutions

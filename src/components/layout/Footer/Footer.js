@@ -129,7 +129,13 @@ const Footer = () => {
               <li><Link to="/services">{t('footer.apiArch')}</Link></li>
               <li><Link to="/services">{t('footer.responsiveDesign')}</Link></li>
               <li><Link to="/services">{t('footer.ecommerce')}</Link></li>
-              <li><Link to="/freelance-web-developer-lucknow">Freelance Web Dev</Link></li>
+              <li><Link to="/freelance-web-developer-lucknow">Freelancer Lucknow</Link></li>
+              <li><Link to="/freelance-web-developer-kanpur">Freelancer Kanpur</Link></li>
+              <li><Link to="/freelance-web-developer-noida">Freelancer Noida</Link></li>
+              <li><Link to="/freelance-web-developer-gurugram">Freelancer Gurugram</Link></li>
+              <li><Link to="/freelance-web-developer-delhi">Freelancer Delhi NCR</Link></li>
+              <li><Link to="/freelance-web-developer-bangalore">Freelancer Bengaluru</Link></li>
+              <li><Link to="/freelance-web-developer-mumbai">Freelancer Mumbai</Link></li>
             </FooterLinks>
           </FooterColumn>
 

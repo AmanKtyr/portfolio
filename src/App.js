@@ -22,6 +22,7 @@ const AboutPage = lazy(() => import('./pages/About/About'));
 const SkillsPage = lazy(() => import('./pages/Skills/Skills'));
 const ProjectsPage = lazy(() => import('./pages/Projects/Projects'));
 const FreelanceLucknow = lazy(() => import('./pages/FreelanceLucknow/FreelanceLucknow'));
+const FreelanceLocation = lazy(() => import('./pages/FreelanceLocation/FreelanceLocation'));
 
 function App() {
   return (
@@ -92,6 +93,17 @@ function AppContent() {
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/freelance-web-developer-lucknow" element={<FreelanceLucknow />} />
               <Route path="/freelancer-lucknow" element={<FreelanceLucknow />} />
+              <Route path="/freelance-web-developer-kanpur" element={<FreelanceLocation cityKey="kanpur" />} />
+              <Route path="/freelancer-kanpur" element={<FreelanceLocation cityKey="kanpur" />} />
+              <Route path="/freelance-web-developer-noida" element={<FreelanceLocation cityKey="noida" />} />
+              <Route path="/freelancer-noida" element={<FreelanceLocation cityKey="noida" />} />
+              <Route path="/freelance-web-developer-gurugram" element={<FreelanceLocation cityKey="gurugram" />} />
+              <Route path="/freelancer-gurugram" element={<FreelanceLocation cityKey="gurugram" />} />
+              <Route path="/freelance-web-developer-delhi" element={<FreelanceLocation cityKey="delhi" />} />
+              <Route path="/freelancer-delhi" element={<FreelanceLocation cityKey="delhi" />} />
+              <Route path="/freelance-web-developer-bangalore" element={<FreelanceLocation cityKey="bangalore" />} />
+              <Route path="/freelance-web-developer-bengaluru" element={<FreelanceLocation cityKey="bangalore" />} />
+              <Route path="/freelance-web-developer-mumbai" element={<FreelanceLocation cityKey="mumbai" />} />
             </Routes>
           </Suspense>
         </PageTransition>
