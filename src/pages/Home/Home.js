@@ -1,14 +1,15 @@
-import React from 'react';
+import React, { lazy, Suspense } from 'react';
 import Meta from '../../components/common/Meta/Meta';
 import Header from '../../components/layout/Header/Header';
 import Hero from '../../components/sections/Hero/Hero';
-import About from '../../components/sections/About/About';
-import TechStack from '../../components/sections/TechStack/TechStack';
-import Projects from '../../components/sections/Projects/Projects';
-import Services from '../../components/sections/Services/Services';
-import Testimonials from '../../components/sections/Testimonials/Testimonials';
-import Contact from '../../components/sections/Contact/Contact';
-import Footer from '../../components/layout/Footer/Footer';
+
+const About = lazy(() => import('../../components/sections/About/About'));
+const TechStack = lazy(() => import('../../components/sections/TechStack/TechStack'));
+const Projects = lazy(() => import('../../components/sections/Projects/Projects'));
+const Services = lazy(() => import('../../components/sections/Services/Services'));
+const Testimonials = lazy(() => import('../../components/sections/Testimonials/Testimonials'));
+const Contact = lazy(() => import('../../components/sections/Contact/Contact'));
+const Footer = lazy(() => import('../../components/layout/Footer/Footer'));
 
 const Home = () => {
   return (
@@ -23,16 +24,17 @@ const Home = () => {
       <Header />
       <Hero />
 
-      <About />
-      <TechStack />
-      <Projects />
-      <Services />
-      <Testimonials />
-      <Contact />
-      <Footer />
+      <Suspense fallback={null}>
+        <About />
+        <TechStack />
+        <Projects />
+        <Services />
+        <Testimonials />
+        <Contact />
+        <Footer />
+      </Suspense>
     </>
   );
 };
 
 export default Home;
-

@@ -39,21 +39,12 @@ const ScanLine = styled.div`
   will-change: transform;
 `;
 
-const GrainOverlay = styled.div`
-  position: absolute;
-  inset: 0;
-  background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/76/1k_ext_9_static_grain.png");
-  opacity: 0.02;
-  pointer-events: none;
-  z-index: 1;
-`;
-
 const Orb = styled.div`
   position: absolute;
   border-radius: 50%;
-  filter: blur(100px);
-  opacity: ${({ theme }) => theme.isDarkMode ? 0.4 : 0.15};
+  opacity: ${({ theme }) => theme.isDarkMode ? 0.35 : 0.15};
   will-change: transform;
+  pointer-events: none;
 `;
 
 // Using subtle professional colors: royal blue, purple, cyan
@@ -133,31 +124,6 @@ const GSAPBackground = () => {
         yoyo: true,
         ease: "sine.inOut"
       });
-      
-      // Mouse interaction for extra modern touch
-      const handleMouseMove = (e) => {
-        const xPos = (e.clientX / window.innerWidth - 0.5) * 40;
-        const yPos = (e.clientY / window.innerHeight - 0.5) * 40;
-        
-        gsap.to('.orb-1', {
-          xPercent: xPos,
-          yPercent: yPos,
-          duration: 2,
-          ease: "power2.out"
-        });
-        gsap.to('.orb-2', {
-          xPercent: -xPos * 1.5,
-          yPercent: -yPos * 1.5,
-          duration: 2.5,
-          ease: "power2.out"
-        });
-      };
-      
-      window.addEventListener('mousemove', handleMouseMove);
-      
-      return () => {
-        window.removeEventListener('mousemove', handleMouseMove);
-      };
     }, containerRef);
 
     return () => ctx.revert();
@@ -165,7 +131,6 @@ const GSAPBackground = () => {
 
   return (
     <BackgroundContainer ref={containerRef}>
-      <GrainOverlay />
       <ScanLine className="global-scan" />
       <Orb1 className="orb-1" />
       <Orb2 className="orb-2" />
