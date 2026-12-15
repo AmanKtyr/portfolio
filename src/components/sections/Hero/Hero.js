@@ -116,13 +116,14 @@ const Hero = () => {
 
       <HeroContent>
         <HeroText>
-          <motion.h4
+          <motion.p
+            className="hero-eyebrow"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
             {t('hero.greeting')}
-          </motion.h4>
+          </motion.p>
           <h1 ref={nameRef}>
             <div className="name-line">{renderName("AMAN")}</div>
             <div className="name-line" style={{ color: 'var(--primary-color)' }}>{renderName("KATIYAR")}</div>

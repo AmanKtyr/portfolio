@@ -21,6 +21,7 @@ const SkillsPage = lazy(() => import('./pages/Skills/Skills'));
 const ProjectsPage = lazy(() => import('./pages/Projects/Projects'));
 const FreelanceLucknow = lazy(() => import('./pages/FreelanceLucknow/FreelanceLucknow'));
 const FreelanceLocation = lazy(() => import('./pages/FreelanceLocation/FreelanceLocation'));
+const NotFound = lazy(() => import('./pages/NotFound/NotFound'));
 
 function App() {
   return (
@@ -75,6 +76,7 @@ function AppContent() {
             <Route path="/freelance-web-developer-bangalore" element={<FreelanceLocation cityKey="bangalore" />} />
             <Route path="/freelance-web-developer-bengaluru" element={<FreelanceLocation cityKey="bangalore" />} />
             <Route path="/freelance-web-developer-mumbai" element={<FreelanceLocation cityKey="mumbai" />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
       </PageTransition>

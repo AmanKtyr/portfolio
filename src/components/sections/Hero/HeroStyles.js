@@ -110,7 +110,7 @@ export const HeroText = styled.div`
     text-align: center;
   }
 
-  h4 {
+  .hero-eyebrow {
     font-size: 1.1rem;
     font-weight: 700;
     color: var(--primary-color);
